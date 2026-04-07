@@ -8,5 +8,5 @@ git init
 git add .
 git commit -m "initial template"
 git branch -M main
-git remote add origin https://github.com/CorsoPython2026/exercise_01.git
+git remote add origin https://github.com/CorsoPython2026/L01_01.git
 git push -u origin main
